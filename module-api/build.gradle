@@ -1,0 +1,10 @@
+dependencies {
+	// Spring Web
+	implementation 'org.springframework.boot:spring-boot-starter-web'
+
+	// module-common
+	implementation project(':module-common')
+
+	// module-common testFixtures 내 클래스 공유: src/test/java에서 공유 가능
+	testImplementation testFixtures(project(':module-common'))
+}

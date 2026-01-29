@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.example.api.ModuleApiApplicationTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-01-29T03:31:20.461Z" hostname="DESKTOP-94PHKVL" time="0.476">
+  <properties/>
+  <testcase name="textFixturesTest()" classname="com.example.api.ModuleApiApplicationTests" time="0.476"/>
+  <system-out><![CDATA[12:31:19.110 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.example.api.ModuleApiApplicationTests]: ModuleApiApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+12:31:19.220 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.example.api.ModuleApiApplication for test class com.example.api.ModuleApiApplicationTests
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.10)
+
+2026-01-29T12:31:19.561+09:00  INFO 95708 --- [    Test worker] c.example.api.ModuleApiApplicationTests  : Starting ModuleApiApplicationTests using Java 17.0.17 with PID 95708 (started by user1 in /home/user1/msa/multi-module/module-api)
+2026-01-29T12:31:19.562+09:00  INFO 95708 --- [    Test worker] c.example.api.ModuleApiApplicationTests  : No active profile set, falling back to 1 default profile: "default"
+2026-01-29T12:31:20.449+09:00  INFO 95708 --- [    Test worker] c.example.api.ModuleApiApplicationTests  : Started ModuleApiApplicationTests in 1.116 seconds (process running for 1.961)
+[TEST] Hello, 홍길동!
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
